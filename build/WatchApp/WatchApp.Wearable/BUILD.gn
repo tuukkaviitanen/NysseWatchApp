@@ -1,0 +1,17 @@
+import("$tizen_core/build/dotnet/project.gni")
+
+dotnet_project("WatchApp/WatchApp.Wearable") {
+  
+   
+  csprojpath = "WatchApp.Wearable.csproj"
+  is_dep = false
+  files = [
+      "WatchApp.Wearable.csproj",
+      "WatchApp.Wearable.cs",
+      "tizen-manifest.xml",
+      "shared/res/WatchApp.Wearable.png",
+  ]
+  deps = [
+      "//WatchApp/WatchApp",
+  ]
+}

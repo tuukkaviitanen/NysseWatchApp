@@ -1,0 +1,9 @@
+# csproj file path
+csproj_file: WatchApp.Wearable.csproj
+
+# files monitored for dirty/modified status
+files:
+  - WatchApp.Wearable.csproj
+  - WatchApp.Wearable.cs
+  - tizen-manifest.xml
+  - shared/res/WatchApp.Wearable.png

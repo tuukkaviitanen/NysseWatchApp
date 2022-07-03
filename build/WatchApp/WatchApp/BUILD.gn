@@ -1,0 +1,17 @@
+import("$tizen_core/build/dotnet/project.gni")
+
+dotnet_project("WatchApp/WatchApp") {
+  
+   
+  csprojpath = "WatchApp.csproj"
+  is_dep = true
+  files = [
+      "App.xaml",
+      "App.xaml.cs",
+      "MainPage.xaml",
+      "MainPage.xaml.cs",
+      "WatchApp.csproj",
+  ]
+  deps = [
+  ]
+}
