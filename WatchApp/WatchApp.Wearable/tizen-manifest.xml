@@ -4,7 +4,7 @@
     <description>Nysse aikataulut ratikkapysäkeille</description>
     <profile name="wearable" />
     <ui-application appid="org.tizen.example.WatchApp.Wearable" exec="WatchApp.Wearable.dll" multiple="false" nodisplay="false" taskmanage="true" type="dotnet" launch_mode="single">
-        <label>WatchApp.Wearable</label>
+        <label>Nysse Aikataulut</label>
         <icon>WatchApp.Wearable.png</icon>
         <metadata key="http://tizen.org/metadata/prefer_dotnet_aot" value="true" />
         <splash-screens />

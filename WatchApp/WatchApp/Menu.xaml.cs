@@ -67,6 +67,9 @@ namespace WatchApp
                 case "Tulli":
                     await Navigation.PushAsync(new MainPage("https://tremonitori.digitransit.fi/view?cont=Rw8qsPoKhKC2RTPORPzBQg=="));//
                     break;
+                case "Keskustori":
+                    await Navigation.PushAsync(new MainPage("https://tremonitori.digitransit.fi/view?cont=Gp-VqATZTaQANab6eg9+VA=="));//
+                    break;
                 case "Sammonaukio":
                     await Navigation.PushAsync(new MainPage("https://tremonitori.digitransit.fi/view?cont=EQCfKQk1O+ZnL0IaxJKb8g=="));//
                     break;

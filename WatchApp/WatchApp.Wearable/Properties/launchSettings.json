@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "WatchApp.Wearable": {
+      "commandName": "Project",
+      "remoteDebugEnabled": false,
+      "authenticationMode": "Windows"
+    }
+  }
+}

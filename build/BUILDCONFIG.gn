@@ -50,7 +50,7 @@ hyb_action_code = ""
 hyb_pack_check = true
 
 profiles_path = "C:/tizen-studio-data/profile/profiles.xml"
-signing_profile = "."
+signing_profile = ""
 # set opt if non empty web projects
 if (hyb_web_pkg != ""){
     opt = false
@@ -65,22 +65,22 @@ strip_debug_info = false
 
 
 # Use default signing profile for packaging
-default_signing_profile = "true"
+default_signing_profile = "false"
 
 # Author certificate for package signing
-author_cert = ""
+author_cert = "C:/Users/Tuukk/SamsungCertificate/TuukkaV/author.p12"
 
 # Distributor certificate for package signing
-distributor_cert = ""
+distributor_cert = "C:/Users/Tuukk/SamsungCertificate/TuukkaV/distributor.p12"
 
 # Distributor2 certificate for package signing
 distributor2_cert = ""
 
 # Author profile item password attr 
-author_pass_attr = ""
+author_pass_attr = "C:\Users\Tuukk\SamsungCertificate\TuukkaV\author.pwd"
 
 # Distributor profile item password attr 
-distributor_pass_attr = ""
+distributor_pass_attr = "C:\Users\Tuukk\SamsungCertificate\TuukkaV\distributor.pwd"
 
 # Distributor2 profile item password attr 
 distributor2_pass_attr = ""
